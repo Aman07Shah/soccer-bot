@@ -1,0 +1,82 @@
+{
+  "made_on": "2026-12-17",
+  "test_matches": 7180,
+  "test_from": "2022-07-01",
+  "test_to": "2026-09-03",
+  "model": {
+    "log_loss": 0.9870278780776118,
+    "brier": 0.5881827129701405
+  },
+  "always_average": {
+    "log_loss": 1.0723068131030178,
+    "brier": 0.6487736868346863
+  },
+  "bookmaker": {
+    "log_loss": 0.9686273861934226,
+    "brier": 0.5759677102219651
+  },
+  "bet_at_bookmaker_odds": {
+    "trades": 2756,
+    "staked": 976.9,
+    "profit": -94.9,
+    "return_pct": -9.71
+  },
+  "bet_on_polymarket_like_prices": {
+    "trades": 2482,
+    "staked": 963.37,
+    "profit": -69.37,
+    "return_pct": -7.2
+  },
+  "calibration": [
+    {
+      "said": 0.0775,
+      "happened": 0.0898,
+      "count": 635
+    },
+    {
+      "said": 0.1567,
+      "happened": 0.1569,
+      "count": 3244
+    },
+    {
+      "said": 0.2623,
+      "happened": 0.2619,
+      "count": 8977
+    },
+    {
+      "said": 0.349,
+      "happened": 0.3583,
+      "count": 2755
+    },
+    {
+      "said": 0.4479,
+      "happened": 0.4434,
+      "count": 2298
+    },
+    {
+      "said": 0.5464,
+      "happened": 0.5375,
+      "count": 1652
+    },
+    {
+      "said": 0.6456,
+      "happened": 0.6404,
+      "count": 1157
+    },
+    {
+      "said": 0.7425,
+      "happened": 0.7544,
+      "count": 631
+    },
+    {
+      "said": 0.8323,
+      "happened": 0.7937,
+      "count": 189
+    },
+    {
+      "said": 0.9038,
+      "happened": 1.0,
+      "count": 2
+    }
+  ]
+}

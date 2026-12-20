@@ -1,0 +1,19 @@
+# Change these without touching any code.
+
+[trading]
+min_edge = 0.03          # our chance must beat price + fee by at least this
+max_edge = 0.15          # bigger gaps usually mean we are missing news, so skip
+max_spread = 0.05        # skip markets where buy and sell prices are far apart
+min_price = 0.05
+max_price = 0.95
+hours_before_kickoff = 48
+contracts = 1            # pretend contracts per trade
+fee_rate = 0.0695        # Polymarket US taker fee: rate x price x (1 - price)
+
+[markets]
+# Polymarket US league codes
+leagues = ["ucl", "epl", "lal", "sea", "bun"]
+
+[results]
+# football-data.org codes, all in its free tier
+competitions = ["CL", "PL", "PD", "SA", "BL1", "FL1", "DED", "PPL", "ELC"]
